@@ -1,0 +1,202 @@
+/* ===== CORES E FONTE ===== */
+:root {
+    --escuro: #3d1c06;
+    --pizza: #e8590c;
+    --creme: #fff4e0;
+    --branco: #ffffff;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: var(--creme);
+    color: var(--escuro);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background-color: var(--escuro);
+}
+
+.navbar-brand {
+    color: var(--branco) !important;
+    font-weight: 700;
+}
+
+.navbar-brand i {
+    color: var(--pizza);
+}
+
+.btn-carrinho {
+    position: relative;
+    color: var(--branco);
+    font-size: 1.4rem;
+}
+
+.btn-carrinho .badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: var(--pizza);
+    font-size: 0.7rem;
+    border-radius: 50%;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    padding: 90px 0;
+    color: var(--branco);
+    background: linear-gradient(135deg, #3d1c06, #e8590c 60%, #f59f00);
+}
+
+.banner .tag {
+    background-color: #ffd43b;
+    color: var(--escuro);
+    font-weight: 600;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+.banner h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 20px 0 10px;
+}
+
+/* ===== BOTÃO PADRÃO ===== */
+.btn-pizza {
+    background-color: var(--pizza);
+    color: var(--branco);
+    border-radius: 14px;
+    padding: 10px 24px;
+    font-weight: 600;
+}
+
+.btn-pizza:hover {
+    background-color: #c2410c;
+    color: var(--branco);
+}
+
+/* ===== CARDS DO CARDÁPIO ===== */
+.titulo-secao {
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+.card-pizza {
+    background-color: var(--branco);
+    border: none;
+    border-radius: 20px;
+    padding: 12px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-pizza:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(61, 28, 6, 0.15);
+}
+
+.card-pizza img {
+    height: 180px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.card-pizza .card-body {
+    padding: 12px 4px 4px;
+}
+
+.preco {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.btn-add {
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 10px;
+    background-color: var(--pizza);
+    color: var(--branco);
+    font-size: 1.2rem;
+}
+
+/* ===== MODAL ===== */
+.modal-content {
+    border: none;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.modal-img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.btn-fechar {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background-color: var(--branco);
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.modal-footer {
+    border-top: none;
+}
+
+/* ===== QUANTIDADE (modal e carrinho) ===== */
+.quantidade {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+}
+
+.btn-qtd {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    background-color: var(--branco);
+}
+
+.btn-qtd:hover {
+    background-color: var(--pizza);
+    color: var(--branco);
+}
+
+/* ===== CARRINHO ===== */
+.offcanvas {
+    background-color: var(--creme);
+}
+
+.item-carrinho {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--branco);
+    border-radius: 16px;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.item-carrinho img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.carrinho-rodape {
+    padding: 20px;
+    background-color: var(--branco);
+}
+
+.aviso {
+    font-size: 0.8rem;
+    margin-bottom: 12px;
+}

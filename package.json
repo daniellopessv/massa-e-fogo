@@ -1,0 +1,15 @@
+{
+  "name": "massa-e-fogo",
+  "version": "1.0.0",
+  "description": "Site de uma pizzaria com carrinho",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
