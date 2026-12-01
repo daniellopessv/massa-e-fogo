@@ -43,9 +43,31 @@ body {
 
 /* ===== BANNER ===== */
 .banner {
+    position: relative;
+    overflow: hidden;
     padding: 90px 0;
     color: var(--branco);
     background: linear-gradient(135deg, #3d1c06, #e8590c 60%, #f59f00);
+}
+
+.banner .container {
+    position: relative;
+    z-index: 1;
+}
+
+.banner-pizza {
+    position: absolute;
+    right: 6%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 340px;
+    max-width: 40%;
+}
+
+@media (max-width: 768px) {
+    .banner-pizza {
+        display: none;
+    }
 }
 
 .banner .tag {
